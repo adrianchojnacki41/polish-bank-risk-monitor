@@ -1,14 +1,11 @@
-
 import numpy as np
 import pandas as pd
 import pytest
-sys.path.append(os.path.abspath(".."))
+
 from src.risk import (
-    es_historical, es_normal, risk_table, var_es_monte_carlo, var_historical, var_normal,
+    correlation_matrix, es_historical, es_normal, portfolio_var_normal,
+    risk_table, var_es_monte_carlo, var_historical, var_normal,
 )
-
-sys.path.append(os.path.abspath(".."))
-
 
 def test_var_historical():
     """ Testing var historical function. """
