@@ -1,13 +1,6 @@
 
 import pandas as pd
 import numpy as np
-import os
-import sys
-sys.path.append(os.path.abspath(".."))
-import matplotlib.pyplot as plt
-from src.returns import prices_wide, log_returns, bank_index
-from src.build_dataset import build_dataset
-import seaborn as sns 
 from scipy.stats import norm,t
 
 
