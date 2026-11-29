@@ -12,8 +12,8 @@ def test_constant_growth():
     simple = simple_returns(prices)
     log = log_returns(prices)
 
-    assert np.allclose(simple["Bank_test"], 0.01, atol=1e-12)
-    assert np.allclose(log["Bank_test"], np.log(1.01), atol=1e-12)
+    assert np.assertEqual(simple["Bank_test"], 0.01, atol=1e-12)
+    assert np.assertEqual(log["Bank_test"], np.log(1.01), atol=1e-12)
 
 
 def test_date_sort():  
