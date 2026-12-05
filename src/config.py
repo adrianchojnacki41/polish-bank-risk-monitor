@@ -6,6 +6,7 @@ PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
 YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/"
 NBP_URL = "https://api.nbp.pl/api/exchangerates/rates/a/"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
+POWERBI_DIR = PROCESSED_DIR / "powerbi"
 
 START_DATE = "2015-01-01"
 TRADING_DAYS = 252
